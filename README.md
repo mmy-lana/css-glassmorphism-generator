@@ -1,5 +1,7 @@
 # CSS Glassmorphism Generator 🔮
 
+Live Demo: [css-glassmorphism-generator.vercel.app](https://css-glassmorphism-generator.vercel.app/)
+
 A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built using **Angular v19+** and **Tailwind CSS v4**.
 
 ## Features
@@ -30,6 +32,7 @@ A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built usi
 │       ├── core/            # Services & Domain Models
 │       └── features/        # Interactive Studio components
 ```
+
 ## Local Development Setup
 
 1. **Clone the repository:**
