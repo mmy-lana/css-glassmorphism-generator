@@ -1,17 +1,3 @@
-```bash
-# Commit all staged changes
-git commit -m "feat(generator): build fully functional glassmorphism UI generator with mobile support"
-
-# Push to the remote repository
-git push -u origin main
-```
-
----
-
-### 3. Complete Updated `README.md`
-
-Create or replace the **`README.md`** file in your **project root** directory with this documentation:
-
 ```markdown
 # CSS Glassmorphism Generator 🔮
 
@@ -50,7 +36,7 @@ A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built usi
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/css-glassmorphism-generator.git
+   git clone https://github.com/mmy-lana/css-glassmorphism-generator.git
    cd css-glassmorphism-generator
    ```
 
