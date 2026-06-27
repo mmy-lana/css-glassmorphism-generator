@@ -1,13 +1,7 @@
 // [Lines above remain unchanged]
 import { ApplicationConfig, provideZonelessChangeDetection } from '@angular/core';
-import { provideRouter, Routes } from '@angular/router';
-
-const routes: Routes = [
-  {
-    path: '',
-    loadComponent: () => import('./features/generator/generator.component').then(m => m.GeneratorComponent)
-  }
-];
+import { provideRouter } from '@angular/router';
+import { routes } from './app.routes';
 
 export const appConfig: ApplicationConfig = {
   providers: [

@@ -31,7 +31,7 @@ import { CodeExporterComponent } from './components/code-exporter/code-exporter.
           
           <div class="flex items-center space-x-4">
             <a 
-              href="https://github.com" 
+              href="https://github.com/mmy-lana/css-glassmorphism-generator" 
               target="_blank" 
               class="text-xs text-slate-400 hover:text-white transition-colors"
             >
