@@ -1,59 +1,72 @@
-# CssGlassmorphismGenerator
-
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.4.
-
-## Development server
-
-To start a local development server, run:
-
 ```bash
-ng serve
+# Commit all staged changes
+git commit -m "feat(generator): build fully functional glassmorphism UI generator with mobile support"
+
+# Push to the remote repository
+git push -u origin main
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+### 3. Complete Updated `README.md`
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Create or replace the **`README.md`** file in your **project root** directory with this documentation:
 
-```bash
-ng generate component component-name
+```markdown
+# CSS Glassmorphism Generator 🔮
+
+A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built using **Angular v19+** and **Tailwind CSS v4**.
+
+## Features
+
+- **Real-Time Visual Playground:** Instantly preview adjustments on multiple dynamic background designs (Neon glow, Warm Sunset, Checkered Grid, and Abstract Art).
+- **Zoneless Signal State:** Engineered on modern Angular Signals for high-performance reactive changes.
+- **Double-Click to Edit:** Fine-tune properties on desktop by double-clicking numeric percentages to type raw values.
+- **Instant Clipboard Export:** Toggle and copy production-ready CSS rules or inline Tailwind configurations.
+- **Fully Responsive:** Optimized layouts across standard desktop displays, tablet structures, and compact mobile screen sizes.
+
+## Tech Stack
+
+- **Framework:** Angular (Zoneless, Standalone Architecture)
+- **Styling:** Tailwind CSS v4 + PostCSS
+- **Deployment:** Vercel / Netlify Optimized
+
+## Folder Architecture
+
+```text
+├── .postcssrc.json          # Tailwind v4 PostCSS Config
+├── vercel.json              # Vercel Deployment Redirects
+├── src/
+│   ├── main.ts              # App bootstrap
+│   ├── styles.css           # Global CSS + Tailwind imports
+│   └── app/
+│       ├── app.config.ts    # Application Providers
+│       ├── app.component.ts # Shell Layout
+│       ├── core/            # Services & Domain Models
+│       └── features/        # Interactive Studio components
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Local Development Setup
 
-```bash
-ng generate --help
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/css-glassmorphism-generator.git
+   cd css-glassmorphism-generator
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the local development server:**
+   ```bash
+   npm start
+   ```
+   Open `http://localhost:4200` to view the generator.
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
 ```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
