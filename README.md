@@ -1,4 +1,3 @@
-```markdown
 # CSS Glassmorphism Generator 🔮
 
 A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built using **Angular v19+** and **Tailwind CSS v4**.
@@ -31,7 +30,6 @@ A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built usi
 │       ├── core/            # Services & Domain Models
 │       └── features/        # Interactive Studio components
 ```
-
 ## Local Development Setup
 
 1. **Clone the repository:**
@@ -55,4 +53,3 @@ A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built usi
    ```bash
    npm run build
    ```
-```
