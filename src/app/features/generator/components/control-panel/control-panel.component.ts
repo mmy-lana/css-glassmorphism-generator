@@ -61,12 +61,13 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
           </div>
           <input
             type="range"
+            aria-label="Glass Opacity"
             min="0"
             max="1"
             step="0.01"
             [ngModel]="state().bgOpacity"
             (ngModelChange)="service.updateState('bgOpacity', $event)"
-            class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+            class="glass-slider w-full h-6 py-[9px] bg-clip-content"
           />
         </div>
 
@@ -96,12 +97,13 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
           </div>
           <input
             type="range"
+            aria-label="Backdrop Blur"
             min="0"
             max="40"
             step="1"
             [ngModel]="state().blur"
             (ngModelChange)="service.updateState('blur', $event)"
-            class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+            class="glass-slider w-full h-6 py-[9px] bg-clip-content"
           />
         </div>
 
@@ -134,9 +136,10 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
             min="0"
             max="80"
             step="1"
+            aria-label="Border radius"
             [ngModel]="state().borderRadius"
             (ngModelChange)="service.updateState('borderRadius', $event)"
-            class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+            class="w-full h-6 py-[9px] bg-clip-content accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer"
           />
         </div>
 
@@ -169,9 +172,10 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
             min="0"
             max="10"
             step="1"
+            aria-label="Border width"
             [ngModel]="state().borderWidth"
             (ngModelChange)="service.updateState('borderWidth', $event)"
-            class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+            class="w-full h-6 py-[9px] bg-clip-content accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer"
           />
         </div>
 
@@ -204,9 +208,10 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
             min="0"
             max="1"
             step="0.01"
+            aria-label="Border opacity"
             [ngModel]="state().borderOpacity"
             (ngModelChange)="service.updateState('borderOpacity', $event)"
-            class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+            class="w-full h-6 py-[9px] bg-clip-content accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer"
           />
         </div>
 
@@ -248,12 +253,16 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
             <span class="text-[9px] text-slate-400">Adds visual dimension.</span>
           </div>
           <button
+            type="button"
+            role="switch"
+            [attr.aria-checked]="state().boxShadow"
+            aria-label="Box shadow"
             (click)="service.updateState('boxShadow', !state().boxShadow)"
-            class="relative inline-flex h-5 w-10 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none"
+            class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none"
             [ngClass]="state().boxShadow ? 'bg-violet-600' : 'bg-slate-700'"
           >
             <span
-              class="pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"
+              class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"
               [ngClass]="state().boxShadow ? 'translate-x-5' : 'translate-x-0'"
             ></span>
           </button>
@@ -288,9 +297,10 @@ import { GlassState } from '../../../../core/models/glass-preset.model';
               min="0.05"
               max="0.6"
               step="0.01"
-              [ngModel]="state().shadowOpacity"
+              aria-label="Shadow opacity"
+            [ngModel]="state().shadowOpacity"
               (ngModelChange)="service.updateState('shadowOpacity', $event)"
-              class="w-full accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer h-1.5"
+              class="w-full h-6 py-[9px] bg-clip-content accent-violet-500 bg-slate-800 rounded-lg appearance-none cursor-pointer"
             />
           </div>
         }
@@ -330,7 +340,7 @@ export class ControlPanelComponent {
       val = Math.max(0, Math.min(40, val));
       this.service.updateState(field, val);
     } else if (field === 'borderRadius') {
-      val = Math.max(0, Math.min(100, val));
+      val = Math.max(0, Math.min(80, val)); // must match the slider bounds (max 80)
       this.service.updateState(field, val);
     } else if (field === 'borderWidth') {
       val = Math.max(0, Math.min(10, val));

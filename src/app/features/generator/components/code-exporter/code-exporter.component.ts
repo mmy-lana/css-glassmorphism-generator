@@ -43,6 +43,7 @@ import { GeneratorService } from '../../../../core/services/generator.service';
         <button
           (click)="copyCode()"
           class="absolute top-3 right-3 p-2 bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white rounded-xl border border-slate-700/50 transition-all opacity-0 group-hover:opacity-100 focus:opacity-100"
+          aria-label="Copy to clipboard"
           title="Copy to clipboard"
         >
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4.5 h-4.5">

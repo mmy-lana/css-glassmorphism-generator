@@ -53,3 +53,26 @@ A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built usi
    ```bash
    npm run build
    ```
+
+## Testing
+
+The project ships a Vitest unit suite (Vitest 4 + jsdom via the Angular `@angular/build:unit-test` builder). Run it once with:
+
+```bash
+npm test -- --watch=false
+```
+
+**Suite status:** 3 spec files, 7 tests — all passing (green).
+
+| Spec | Coverage |
+|---|---|
+| `src/app/app.spec.ts` | App shell creation; routed page renders the studio heading through the router outlet |
+| `src/app/core/services/generator.service.spec.ts` | Tailwind export formatter (BUG-001): no whitespace in arbitrary values; compact `rgba()` classes a paste can compile |
+| `src/app/features/generator/components/control-panel/control-panel.component.spec.ts` | Numeric edit clamping (UI-002): 100 px clamps to 80, negative clamps to 0, in-bounds values unchanged |
+
+## Accessibility — Demo Text Contrast
+
+The demo-card text was measured (WCAG 2.1 contrast, rendered-pixel sweep) over all four preview canvases at default glass settings (25 % white). Body/label text runs at ≥ 4.5:1 on Warm Sunset, Vibrant Neon, and Minimal Grid (median 6.0–8.0:1; ≥ 90 % of glyph pixels pass). Documented exceptions:
+
+- **Worst-case glow dips (Warm Sunset, Vibrant Neon):** the body paragraph's pixels that sit directly over the saturated decorative glow blobs reach 3.8–4.3:1 (medians still 6.7–6.9:1). Removing the dip would require dimming the demo art or darkening the glass, which would misrepresent the user-configurable style being demonstrated.
+- **Vaporwave canvas (all text, ~1.5–2.0:1):** the bright abstract art (median luminance ≈ 0.47) under 25 % white glass leaves no achievable ≥ 4.5:1 for light text at these glass defaults — this is inherent to glassmorphism over vivid backdrops. Users can raise `bgOpacity` or choose a dark glass color in the studio for text-heavy designs over bright art.

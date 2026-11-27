@@ -9,11 +9,11 @@ import { GeneratorService } from '../../../../core/services/generator.service';
   template: `
     <div class="flex flex-col h-full space-y-4">
       <!-- Top Action Bar -->
-      <div class="flex justify-between items-center">
+      <div class="flex flex-wrap justify-between items-center gap-2">
         <h3 class="text-xs font-medium text-slate-400 uppercase tracking-widest">Real-time Preview</h3>
         
         <!-- Canvas Background Selectors -->
-        <div class="flex items-center space-x-1.5 bg-slate-850 p-1 rounded-xl border border-slate-800">
+        <div class="flex flex-wrap items-center gap-1.5 bg-slate-850 p-1 rounded-xl border border-slate-800">
           @for (bg of backgrounds; track bg.value) {
             <button
               (click)="service.updateState('previewBg', bg.value)"
@@ -55,14 +55,14 @@ import { GeneratorService } from '../../../../core/services/generator.service';
         >
           <div class="flex justify-between items-start">
             <div class="space-y-1">
-              <span class="text-[10px] uppercase font-bold tracking-widest text-slate-300 opacity-80">Design System Pro</span>
+              <span class="text-[10px] uppercase font-bold tracking-widest text-white">Design System Pro</span>
               <h4 class="text-xl font-bold tracking-tight">Glassmorphic UI</h4>
             </div>
             <span class="text-lg">✨</span>
           </div>
 
           <div class="space-y-2">
-            <p class="text-xs text-slate-200/95 leading-relaxed font-light">
+            <p class="text-xs text-white leading-relaxed font-light">
               This card renders the exact background opacity and structural backdrop-filter configs from the studio.
             </p>
           </div>
@@ -72,7 +72,7 @@ import { GeneratorService } from '../../../../core/services/generator.service';
               <span class="w-3 h-3 rounded-full bg-white/40"></span>
               <span class="w-3 h-3 rounded-full bg-white/20"></span>
             </div>
-            <span class="text-xs font-mono opacity-70">v1.0.0</span>
+            <span class="text-xs font-mono">v1.0.0</span>
           </div>
         </div>
       </div>

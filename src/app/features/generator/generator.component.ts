@@ -25,7 +25,7 @@ import { CodeExporterComponent } from './components/code-exporter/code-exporter.
             </div>
             <div>
               <h1 class="text-sm font-bold tracking-wider uppercase text-white">Glassmorphism</h1>
-              <span class="text-[10px] text-slate-400 block -mt-1">UI Engine v4</span>
+              <span class="inline-flex min-h-6 items-center text-[10px] text-slate-400 block -mt-1">UI Engine v4</span>
             </div>
           </div>
           
@@ -33,7 +33,7 @@ import { CodeExporterComponent } from './components/code-exporter/code-exporter.
             <a 
               href="https://github.com/mmy-lana/css-glassmorphism-generator" 
               target="_blank" 
-              class="text-xs text-slate-400 hover:text-white transition-colors"
+              class="inline-flex min-h-6 items-center text-xs text-slate-400 hover:text-white transition-colors"
             >
               GitHub Codebase
             </a>

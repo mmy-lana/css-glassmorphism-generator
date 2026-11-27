@@ -121,14 +121,19 @@ export class GeneratorService {
     };
   });
 
+  // Helper: Tailwind arbitrary values cannot contain spaces — emit compact rgba()
+  private hexToRgbaCompact(hex: string, alpha: number): string {
+    return this.hexToRgba(hex, alpha).replace(/\s+/g, '');
+  }
+
   // Reactive matching Tailwind CSS class compilation
   readonly computedTailwind = computed(() => {
     const s = this.state();
-    let tw = `bg-[${this.hexToRgba(s.bgColor, s.bgOpacity)}]\n`;
+    let tw = `bg-[${this.hexToRgbaCompact(s.bgColor, s.bgOpacity)}]\n`;
     tw += `backdrop-blur-[${s.blur}px]\n`;
     if (s.borderWidth > 0) {
       tw += `border-[${s.borderWidth}px]\n`;
-      tw += `border-[${this.hexToRgba(s.borderColor, s.borderOpacity)}]\n`;
+      tw += `border-[${this.hexToRgbaCompact(s.borderColor, s.borderOpacity)}]\n`;
     }
     tw += `rounded-[${s.borderRadius}px]`;
     if (s.boxShadow) {
