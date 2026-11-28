@@ -1,12 +1,12 @@
-# CSS Glassmorphism Generator 🔮
+# CSS Glassmorphism Generator
 
 Live Demo: [css-glassmorphism-generator.vercel.app](https://css-glassmorphism-generator.vercel.app/)
 
-A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built using **Angular v19+** and **Tailwind CSS v4**.
+A modern, highly visual CSS and Tailwind CSS glassmorphic style engine built using **Angular 22** and **Tailwind CSS v4**.
 
 ## Features
 
-- **Real-Time Visual Playground:** Instantly preview adjustments on multiple dynamic background designs (Neon glow, Warm Sunset, Checkered Grid, and Abstract Art).
+- **Real-Time Visual Playground:** Instantly preview adjustments on multiple dynamic background designs (Warm Sunset, Vibrant Neon, Minimal Grid, and Vaporwave).
 - **Zoneless Signal State:** Engineered on modern Angular Signals for high-performance reactive changes.
 - **Double-Click to Edit:** Fine-tune properties on desktop by double-clicking numeric percentages to type raw values.
 - **Instant Clipboard Export:** Toggle and copy production-ready CSS rules or inline Tailwind configurations.
